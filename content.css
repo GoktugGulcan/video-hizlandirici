@@ -1,0 +1,14 @@
+.__vh-overlay {
+  position: fixed;
+  z-index: 2147483647;
+  pointer-events: none;
+  background: rgba(0, 0, 0, 0.78);
+  color: #fff;
+  font: 600 16px/1 system-ui, -apple-system, "Segoe UI", sans-serif;
+  letter-spacing: 0.3px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+.__vh-overlay.show { opacity: 1; }

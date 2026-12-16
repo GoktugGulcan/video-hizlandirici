@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>Video Hızlandırıcı</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="title">⏩ Video Hızlandırıcı</div>
+    <div id="host" class="host"></div>
+  </header>
+
+  <div class="speed">
+    <button id="minus" class="round" title="Yavaşlat">−</button>
+    <div id="value" class="value">1×</div>
+    <button id="plus" class="round" title="Hızlandır">+</button>
+  </div>
+
+  <input type="range" id="slider" min="0" max="100" step="0.1">
+
+  <div class="presets" id="presets"></div>
+
+  <div class="seg">
+    <button id="modeSite">Bu site</button>
+    <button id="modeGlobal">Tüm siteler</button>
+  </div>
+
+  <label class="opt"><input type="checkbox" id="disabled"> Bu sitede eklentiyi kapat</label>
+  <label class="opt"><input type="checkbox" id="overlay"> Ekranda hız göstergesi</label>
+  <label class="opt"><input type="checkbox" id="keys"> Klavye kısayolları</label>
+  <label class="opt"><input type="checkbox" id="enforce"> Site hızı değiştirirse geri uygula</label>
+
+  <footer>S yavaşlat · D hızlandır · R sıfırla / geri al · Z / X ±10 sn</footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
